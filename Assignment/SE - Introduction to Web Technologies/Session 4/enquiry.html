@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enquiry - Code Guide</title>
+</head>
+
+<body>
+    <header id="introduction">
+        <h1>Code Guide</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="enquiry.html">Enquiry</a>
+            <a href="faculty.html">Faculty</a>
+        </nav>
+    </header>
+
+    <main>
+        <article id="enquiry-form">
+            <h2>Enquiry Form</h2>
+            <form action="" method="GET">
+                <div>
+                    <label for="student_name">Student Name:</label>
+                    <input type="text" name="student_name" id="student_name" minlength="3" required>
+                </div>
+                <div>
+                    <label for="parent_email">Parent Email:</label>
+                    <input type="email" name="parent_email" id="parent_email" required>
+                </div>
+                <div>
+                    <label for="parent_phone">Parent Phone:</label>
+                    <input type="tel" name="parent_phone" id="parent_phone" pattern="[0-9]{10}"
+                        title="Please enter a valid 10-digit phone number." required>
+                </div>
+                <div>
+                    <label for="age">Age:</label>
+                    <input type="number" name="age" id="age" min="5" max="18" required>
+                </div>
+                <div>
+                    <label for="subject">Subject:</label>
+                    <select name="subject" id="subject" required>
+                        <option value="" selected disabled>Choose a subject</option>
+                        <option value="Python Development">Python Development</option>
+                        <option value="Web Development">Web Development</option>
+                        <option value="Java Development">Java Development</option>
+                        <option value="Database Management">Database Management</option>
+                        <option value="Data Structures & Algorithms">Data Structures & Algorithms</option>
+                    </select>
+                </div>
+                <div>
+                    <label>Mode:</label>
+                    <span>
+                        <input type="radio" name="mode" id="online_mode" value="Online" required>
+                        <label for="online_mode">Online</label>
+                    </span>
+                    <span>
+                        <input type="radio" name="mode" id="offline_mode" value="Offline" required>
+                        <label for="offline_mode">Offline</label>
+                    </span>
+                </div>
+                <div>
+                    <label for="message-box">Message:</label>
+                    <textarea name="message" id="message-box" rows="4" cols="40"></textarea>
+                </div>
+                <div>
+                    <button type="submit">Submit</button>
+                    <button type="reset">Reset</button>
+                </div>
+            </form>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Code Guide. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>

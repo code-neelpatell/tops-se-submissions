@@ -1,0 +1,22 @@
+html
+  head
+    meta
+    link
+    meta
+    title
+    style
+  body
+    style
+    svg
+      path
+      g
+        path
+        use
+    p
+    p
+    p
+    p
+    p
+    p
+    a
+    script
