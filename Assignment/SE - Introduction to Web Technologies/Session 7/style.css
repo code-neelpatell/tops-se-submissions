@@ -1,0 +1,158 @@
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', Arial, sans-serif;
+}
+
+header {
+    background-color: #1B1B2F;
+    color: #F5F5F5;
+    padding: 0px 20px;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+main {
+    min-height: 1500px;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    border-top: 1px solid darkgray;
+}
+
+h1 {
+    color: rgb(255, 195, 0);
+}
+
+h2 {
+    color: darkslateblue;
+}
+
+h1,
+h2 {
+    letter-spacing: 2px;
+}
+
+p {
+    color: black;
+}
+
+.highlight {
+    line-height: 1.5;
+}
+
+article,
+#contact {
+    padding: 0px 5px;
+}
+
+footer p {
+    color: gray;
+}
+
+/* Added from Session 6 */
+
+.pass {
+    width: 220px;
+    padding: 16px;
+    border: 2px solid #1B1B2F;
+    margin: 12px;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.register-link {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    text-decoration: none;
+    padding: 10px;
+    background-color: #1B1B2F;
+    color: #F5F5F5;
+}
+
+.badge {
+    background-color: tomato;
+    color: #F5F5F5;
+    padding: 5px 10px;
+    border-radius: 2px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+/* Added from Session 7 */
+
+.passes {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+#schedule .events {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+}
+
+#schedule .slot {
+    padding: 10px;
+    border: 2px solid darkgray;
+    flex: 1;
+}
+
+#schedule .slot:first-child {
+    flex: 2;
+}
+
+#event-gallery .gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 100px);
+    gap: 10px;
+}
+
+.gallery div {
+    padding: 10px;
+
+}
+
+.gallery div:first-child {
+    background-color: #1B1B2F;
+    color: white;
+}
+
+.gallery div:nth-child(2),
+.gallery div:nth-child(7) {
+    background-color: rgb(255, 195, 0);
+}
+
+.gallery div:nth-child(3),
+.gallery div:nth-child(5) {
+    background-color: darkslateblue;
+    color: white;
+}
+
+.gallery div:nth-child(4),
+.gallery div:nth-child(6) {
+    background-color: darkgray;
+}
+
+.gallery div:last-child {
+    background-color: tomato;
+    color: white;
+}
+
+header nav {
+    display: flex;
+    gap: 16px;
+}
+
+header nav a {
+    text-decoration: none;
+    color: #F5F5F5;
+}
