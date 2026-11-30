@@ -1,0 +1,27 @@
+.navbar-brand {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.btn-primary {
+    background-color: #0D9488;
+    border-color: #0D9488;
+    &:hover {
+        background-color: #0F766E;
+        border-color: #0F766E;
+    }
+}
+
+.card {
+    border-color: darkgray;
+    border-width: 2px;
+}
+
+.site-footer {
+    background-color: #0D9488;
+    color: white;
+}
+
+.navbar .nav-link.active {
+    color: #0D9488;
+    border-bottom: #0D9488;
+}
