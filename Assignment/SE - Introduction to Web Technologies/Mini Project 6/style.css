@@ -1,0 +1,32 @@
+#hero,
+#timetable {
+    background-color: lightgray;
+}
+
+#plans,
+#enquiry {
+    background-color: white;
+}
+
+#hero p {
+    max-width: 600px;
+}
+
+#timetable table {
+    padding: 10px;
+}
+
+#timetable table th {
+    border: 2px solid rgb(40, 40, 40);
+    padding: 5px;
+    background-color: darkgray;
+}
+
+#timetable table td {
+    border: 2px solid rgb(40, 40, 40);
+    padding: 5px;
+}
+
+#enquiry form {
+    max-width: 600px;
+}
